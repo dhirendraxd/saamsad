@@ -1044,7 +1044,7 @@ const AccountHub = ({ targetRole }: { targetRole?: Role }) => {
                     <div className="surface-line border-dashed border-accent/40 pt-8 text-center">
                       <p className="text-sm font-semibold text-foreground">No projects in your constituency yet</p>
                       <p className="mt-1 text-xs text-muted-foreground">Check back soon or explore other regions</p>
-                      <Link href="/explore">
+                      <Link to="/explore">
                         <Button variant="civic" size="sm" className="mt-3 rounded-none">
                           Explore all projects
                         </Button>

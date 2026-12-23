@@ -39,6 +39,7 @@ const nextConfig: NextConfig = {
     pagesBufferLength: 2,
   },
   turbopack: {
+    root: process.cwd(),
     resolveAlias: {
       "@/*": "./src/*",
     },

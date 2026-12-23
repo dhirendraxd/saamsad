@@ -537,8 +537,8 @@ export const mockEducationTopics: EducationTopic[] = [
     title: "Digital Rights & Freedom of Expression",
     description: "Help young citizens protect free expression and understand digital safety, privacy, and cyber law basics.",
     category: "Digital Rights",
-    constituency: "Butwal 2",
-    ward: "Ward 2",
+    readTime: "8 min",
+    icon: "💻",
   },
   {
     id: "e3",
